@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Profile Hub</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <style>
+        /* Pure CSS Click to Show Bala */
+        .con { text-align: center; margin-top: 30px; }
+        #toggle { display: none; }
+        label {
+            display: inline-block;
+            background-color: royalblue;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        label:hover { background-color: dodgerblue; }
+        .message {
+            display: none;
+            font-size: 30px;
+            font-weight: bold;
+            color: black;
+            margin-top: 20px;
+            transition: 0.3s ease;
+        }
+        #toggle:checked + label + .message {
+            display: block;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: scale(0.9);}
+            to {opacity: 1; transform: scale(1);}
+        }
+
+        #contact{
+            background-color: rgb(226, 220, 231);
+            background-position: 200px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">Balaji Mohan</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="https://www.instagram.com/___bxlx_xx___?igsh=OHo5c2UxMGc1MTNw">Instagram</a></li>
+                
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="section home">
+        <div class="container">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Hi, I’m Balaji Mohan — a passionate developer building creative web solutions.</p>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am a web developer with experience in HTML, CSS, JavaScript, and AI-driven website design. I love turning ideas into real, interactive projects.</p>
+            <br>
+            <img class="img" src="WhatsApp Image 2025-10-11 at 23.36.10_2b7868f9.jpg" height="200" width="200">
+            <p><mark>Studying at SIMATS Engineering</mark></p>
+            <ul>
+                <li>My aim is to become a skilled cybersecurity engineer.</li>
+                <li>I want to start my own startup company.</li>
+                <li>If you're interested in joining a startup, <i>kindly contact me</i>.</li>
+                <li>We can work together!</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <div class="project-card"><h3>Project 1</h3><p style="color: aquamarine;">Updating soon</p></div>
+                <div class="project-card"><h3>Project 2</h3><p style="color: aquamarine;">Updating soon</p></div>
+                <div class="project-card"><h3>Project 3</h3><p style="color: aquamarine;">Updating soon</p></div>
+                <div class="project-card"><h3>Project 4</h3><p style="color: aquamarine;">Updating soon</p></div>
+                <div class="project-card"><h3>Project 5</h3><p style="color: aquamarine;">Updating soon</p></div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="cssskil">
+        <h1>MY SOFT SKILLS</h1>
+        <div>
+            <img src="html.jpeg" height="200" width="200">
+            <p><b>HYPERTEXT MARKUP LANGUAGE</b></p>
+            <img src="css.png" height="200" width="200">
+            <p><b>CASCADING STYLE SHEETS</b></p>
+            <img src="c.png" height="200" width="200">
+            <p><b>C LANGUAGE</b></p>
+
+        </div>
+                <div class="con1">
+            <input type="checkbox" id="toggle">
+            <label for="toggle">LEARNING</label>
+            <div class="message"><h1>JAVASCRIPT</h1></div>
+            <div class="message"><img src="/WhatsApp Image 2025-10-13 at 21.30.55_49052bc7.jpg"></div>
+        </div>
+
+       <div class="con">
+    <input type="checkbox" id="toggle1">
+    <label for="toggle1">Click Me</label>
+    <div class="text1"><h1>BALAJI CYBERSECURITY ENGINEER</h1></div>
+</div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+        <div class="container1">
+            <h2>Contact Me</h2><br>
+            <form action="https://formsubmit.co/balajimohan573@gmail.com" method="POST"><br>
+            <label>ENTER YOUR NAME</label><br><br>
+            <input type="text" name="name" required><br><br>
+            <label>ENTER YOUR EMAIL</label><br><br>
+            <input type="email" name="email" required><br><br>
+            <label>WRITE YOUR COMMAND</COMMand></label><br><br>
+            <input type="text" name="text" required><br><br>
+            <button type="submit">Send</button>
+            </form>
+
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Balaji Mohan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    

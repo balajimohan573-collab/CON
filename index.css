@@ -1,0 +1,259 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Header */
+header {
+    background: #1e1e1e;
+    color: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    float: left;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+header nav {
+    float: right;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Sections */
+.section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.home {
+    background: #f4f4f4;
+}
+
+.about {
+    background: #e8e8e8;
+}
+
+.projects {
+    background: #f4f4f4;
+}
+
+.contact {
+    background: #bd2c2c;
+}
+
+
+/* The animation code */
+@keyframes box {
+ from { background-color: red; }
+ to { background-color: rgb(111, 0, 255); }
+}
+/* Project Grid */
+.project-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation-name: box;
+    animation-duration: 4s;
+    background-color: #000957;
+    animation-iteration-count: infinite;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 5s;
+    transform: translateX(500px);
+    transform: perspective(300px);
+}
+
+
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 15px;
+    background-color: #e0891f;
+    border-radius: 10px;
+    display: block;
+    height: 500px;
+    width: 400px;
+}
+
+form input, form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #1e1e1e;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #e70a0a;
+}
+
+/* Footer */
+footer {
+    background: #1e1e1e;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+.img{
+    padding: 20px 0;
+    height: 200px;
+    width: 300;
+    border-radius: 100px;
+
+}
+.img:hover{
+    height:400px;
+    width: 400px;
+   
+}
+#skills{
+    border-radius: 20px;
+}
+
+#skills:hover{
+          transform: translate3d(500px)
+          
+}
+.con {
+    text-align: center;
+  }
+
+  /* hide the checkbox */
+  #clickToggle{
+    display: none;
+  }
+
+  /* label acts like button */
+  label {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: capitalize;
+    transition: background 0.3s ease;
+    padding-bottom:  20PX;
+  }
+
+  label:hover {
+    background-color: #1d4ed8;
+  }
+
+  /* bala text (hidden by default) */
+  .text {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #111827;
+    opacity: 0;
+    transform: translateY(-100px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    padding-bottom:  20PX;
+  }
+
+.con {
+    text-align: center;
+}
+
+/* hide the checkbox */
+#toggle1 {
+    display: none;
+}
+
+/* label acts like button */
+label {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: capitalize;
+    transition: background 0.3s ease;
+    padding-bottom: 20px;
+}
+
+label:hover {
+    background-color: #1d4ed8;
+}
+
+/* hidden text */
+.text1 {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #111827;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    padding-bottom: 20px;
+}
+
+/* when checkbox is checked, show text */
+#toggle1:checked + label + .text1 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.
